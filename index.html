@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulces Delicias - Tienda</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🍰 Dulces Delicias</h1>
+        <nav>
+            <a href="#productos">Productos</a>
+            <a href="#sobre-nosotros">Sobre Nosotros</a>
+            <a href="#contacto">Contacto</a>
+            <button id="ver-carrito">🛒 Carrito (0)</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Endulza tu día con nuestras delicias</h2>
+        <p>Pasteles, cupcakes y postres hechos con amor</p>
+    </section>
+
+    <section id="productos">
+        <h2>Nuestros Productos</h2>
+        <div class="productos-container" id="lista-productos">
+            <!-- Los productos se generan con JavaScript -->
+        </div>
+    </section>
+
+    <section id="sobre-nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>En Dulces Delicias creamos postres únicos con ingredientes frescos, combinando tradición y creatividad.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo" required>
+            <textarea placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Modal Carrito -->
+    <div id="modal-carrito" class="modal">
+        <div class="modal-content">
+            <span id="cerrar-carrito">&times;</span>
+            <h2>Tu Carrito</h2>
+            <div id="items-carrito"></div>
+            <p><strong>Total:</strong> $<span id="total">0</span></p>
+            <button id="finalizar-compra">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Dulces Delicias | Síguenos en redes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
